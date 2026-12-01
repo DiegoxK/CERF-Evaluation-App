@@ -118,7 +118,7 @@ export async function POST(req: NextRequest) {
     const { text, taskDescription } = parseResult.data;
 
     const result = streamObject({
-      model: openrouter.chat("google/gemini-2.0-flash-001"),
+      model: openrouter.chat("google/gemini-2.5-flash-lite"),
       schema: evaluationSchema,
       system: `You are an expert CEFR language evaluator. Your task is to analyze the user's text and provide a detailed, encouraging evaluation.
       Your response MUST be a structured JSON object that strictly conforms to the provided schema.
